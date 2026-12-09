@@ -1,0 +1,377 @@
+{
+  "brandLogo": null,
+  "brand": {
+    "name": "Mechaform Designs",
+    "title": "Mechanical Design & 3D CAD Engineering Studio",
+    "tagline": "Helping startups & manufacturers bring products to life.",
+    "location": "Dallas, TX · Serving Clients Worldwide"
+  },
+  "home": {
+    "heroBadge": "SOLIDWORKS · AUTOCAD · 3D MODELING · DFM",
+    "heroHeadline": "Precision Mechanical Design Engineered for Manufacturing.",
+    "heroIntro": "Mechaform Designs transforms concepts, sketches, and technical requirements into accurate 3D CAD models, sheet metal fabrications, mechanical assemblies, and production-ready engineering drawings.",
+    "stats": [
+      {
+        "label": "CAD Projects Delivered",
+        "value": 150,
+        "suffix": "+"
+      },
+      {
+        "label": "Startups & Manufacturers",
+        "value": 65,
+        "suffix": "+"
+      },
+      {
+        "label": "Manufacturing Accuracy",
+        "value": 99,
+        "suffix": "%"
+      },
+      {
+        "label": "Design Revisions Supported",
+        "value": 100,
+        "suffix": "%"
+      }
+    ],
+    "processSteps": [
+      {
+        "step": "01",
+        "title": "Concept & Specification Intake",
+        "desc": "Share your rough sketch, PDF, reference part, or product brief along with target manufacturing method."
+      },
+      {
+        "step": "02",
+        "title": "Parametric 3D CAD Engineering",
+        "desc": "We build clean, feature-based SolidWorks models with proper draft angles, bend radii, and clearances."
+      },
+      {
+        "step": "03",
+        "title": "DFM Validation & Drawings",
+        "desc": "Interference checks, tolerance callouts, flat patterns, and GD&T 2D drawings ready for shop floor fabrication."
+      },
+      {
+        "step": "04",
+        "title": "Production Handoff",
+        "desc": "Receive native SLDPRT/SLDASM, STEP, IGES, DXF, and PDF drawing packages with responsive revision support."
+      }
+    ]
+  },
+  "about": {
+    "heroIntro": "Mechaform Designs is a specialized mechanical engineering and CAD studio focused on SolidWorks 3D modeling, AutoCAD drafting, sheet metal engineering, and product development for startups and industrial manufacturers.",
+    "mission": "Our mission is to bridge the gap between an early engineering idea and a manufacturable physical product—delivering clean, accurate, fabrication-ready CAD packages without agency bloat.",
+    "story": [
+      "Born from hands-on mechanical engineering practice and over 150 published CAD showcases, Mechaform Designs partners directly with hardware founders, machine shops, and manufacturing teams who need dependable 3D modeling and drafting.",
+      "Great mechanical design goes far beyond visual geometry. Every enclosure, bracket, shaft, and multi-part assembly is engineered around how it will actually be laser-cut, bent, CNC machined, or injection molded.",
+      "Whether you are launching your first hardware prototype or scaling a factory product line, we turn sketches, legacy drawings, and physical concepts into clean SolidWorks and AutoCAD deliverables."
+    ],
+    "storyClosing": "Precision geometry, manufacturing discipline, and responsive communication—built into every CAD file.",
+    "strengths": [
+      {
+        "title": "Design for Manufacturability (DFM)",
+        "desc": "Models built specifically for CNC machining, sheet metal laser/press-brake bending, and injection molding."
+      },
+      {
+        "title": "Startup Speed, Industrial Rigor",
+        "desc": "Direct collaboration with a mechanical design engineer—fast turnaround without sacrificing GD&T standards."
+      },
+      {
+        "title": "Clean Parametric Feature Trees",
+        "desc": "Fully editable native SolidWorks and AutoCAD files organized so your internal team can iterate effortlessly."
+      },
+      {
+        "title": "End-to-End File Deliverables",
+        "desc": "Native SLDPRT/SLDASM, STEP, IGES, STL, DXF flat patterns, BOM tables, and print-ready PDF drawings."
+      }
+    ]
+  },
+  "services": {
+    "heroIntro": "Comprehensive SolidWorks, AutoCAD, and mechanical product engineering services tailored for startups, product inventors, and manufacturing facilities.",
+    "items": [
+      {
+        "id": "svc-modeling",
+        "icon": "modeling",
+        "image": null,
+        "title": "SolidWorks 3D CAD Modeling",
+        "desc": "Parametric 3D mechanical parts and industrial components engineered from sketches, dimensions, PDFs, or reference samples.",
+        "deliverables": [
+          "Feature-based parametric part modeling",
+          "Machined & cast component geometry",
+          "Surface & solid hybrid modeling",
+          "Native SLDPRT + STEP / IGES exports",
+          "Manufacturing-ready tolerances"
+        ],
+        "turnaround": "2–5 Business Days",
+        "price": "From $75 / part",
+        "cta": "Request 3D Modeling"
+      },
+      {
+        "id": "svc-sheetmetal",
+        "icon": "sheetmetal",
+        "image": null,
+        "title": "Sheet Metal Design & Enclosures",
+        "desc": "Fabrication-ready sheet metal cabinets, brackets, and electrical enclosures with accurate bend allowances and laser-ready flat patterns.",
+        "deliverables": [
+          "Custom enclosures, chassis & panels",
+          "K-factor & bend radius optimization",
+          "Tab-and-slot self-fixturing joints",
+          "1:1 DXF flat patterns for laser/CNC",
+          "Bend table & forming callouts"
+        ],
+        "turnaround": "3–5 Business Days",
+        "price": "From $95 / enclosure",
+        "cta": "Request Sheet Metal"
+      },
+      {
+        "id": "svc-assembly",
+        "icon": "assembly",
+        "image": null,
+        "title": "Mechanical Assemblies & Mechanisms",
+        "desc": "Multi-component SolidWorks assemblies with proper concentric/coincident mates, motion verification, and interference checking.",
+        "deliverables": [
+          "Top-down & bottom-up assemblies",
+          "Collision & clearance verification",
+          "Exploded assembly views",
+          "Structured Bill of Materials (BOM)",
+          "Hardware & fastener integration"
+        ],
+        "turnaround": "4–7 Business Days",
+        "price": "From $150 / assembly",
+        "cta": "Request Assembly"
+      },
+      {
+        "id": "svc-drawings",
+        "icon": "drawings",
+        "image": null,
+        "title": "AutoCAD & 2D Engineering Drawings",
+        "desc": "Clear, shop-floor-ready 2D manufacturing drawings with orthographic, section, and detail views, GD&T tolerances, and material specs.",
+        "deliverables": [
+          "ISO / ASME Y14.5 compliant sheets",
+          "Section, detail & auxiliary views",
+          "GD&T tolerances & surface finish",
+          "AutoCAD DWG + PDF drawing sets",
+          "Revision control & title blocks"
+        ],
+        "turnaround": "1–3 Business Days",
+        "price": "From $50 / sheet",
+        "cta": "Request 2D Drawings"
+      },
+      {
+        "id": "svc-product",
+        "icon": "product",
+        "image": null,
+        "title": "Startup Product Development & DFM",
+        "desc": "Full concept-to-prototype mechanical design helping hardware startups prepare enclosures and mechanisms for 3D printing, CNC, or tooling.",
+        "deliverables": [
+          "Concept architecture & industrial form",
+          "3D printing & CNC prototype prep",
+          "Injection molding draft & rib design",
+          "Design for Assembly (DFA) optimization",
+          "Photorealistic CAD renders"
+        ],
+        "turnaround": "1–2 Weeks",
+        "price": "Custom Quote",
+        "cta": "Start Product Design"
+      },
+      {
+        "id": "svc-conversion",
+        "icon": "conversion",
+        "image": null,
+        "title": "2D-to-3D CAD Conversion & Rebuild",
+        "desc": "Convert legacy blueprints, scanned PDFs, hand sketches, or STL meshes into clean, fully parametric editable SolidWorks CAD files.",
+        "deliverables": [
+          "Legacy paper/PDF to parametric 3D",
+          "Reverse engineering from dimensions",
+          "Mesh/STL cleanup to solid BREP",
+          "Design modification & modernization",
+          "Multi-format CAD package delivery"
+        ],
+        "turnaround": "2–4 Business Days",
+        "price": "From $65 / model",
+        "cta": "Request Conversion"
+      }
+    ]
+  },
+  "portfolio": {
+    "intro": "Explore completed SolidWorks 3D models, sheet metal enclosures, mechanical assemblies, and product engineering packages built for startups and manufacturers."
+  },
+  "projects": [
+    {
+      "id": "proj-01",
+      "category": "sheet-metal",
+      "categoryLabel": "Sheet Metal Design",
+      "title": "NEMA-Style Industrial Control Enclosure",
+      "client": "Apex Automation Systems",
+      "desc": "Laser-cut and press-brake formed 14-gauge steel control cabinet with gasket flange, DIN rail mounts, and DXF flat patterns.",
+      "full": "Engineered a weather-resistant industrial control enclosure in SolidWorks Sheet Metal. Incorporated folded drip flanges, concealed hinge clearances, louver vents, and tab-and-slot weld alignment features. Delivered complete 1:1 DXF flat patterns and bend-sequence drawings directly to the fabrication shop.",
+      "software": "SolidWorks Sheet Metal",
+      "type": "Enclosure Fabrication",
+      "output": "SLDPRT + DXF Flat Patterns + 2D Drawings",
+      "tags": [
+        "Sheet Metal",
+        "DXF",
+        "Enclosure",
+        "DFM"
+      ],
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20420%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22g%22%20width%3D%2232%22%20height%3D%2232%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M%2032%200%20L%200%200%200%2032%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.12%22%20stroke-width%3D%220.8%22%2F%3E%3C%2Fpattern%3E%3ClinearGradient%20id%3D%22bgGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230A192F%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230F294A%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23bgGrad)%22%2F%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22592%22%20height%3D%22372%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.25%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M160%20280%20L160%20135%20L250%2095%20L460%2095%20L460%20240%20L370%20280%20Z%22%20fill%3D%22%230F294A%22%20fill-opacity%3D%220.85%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Cpolyline%20points%3D%22160%2C135%20370%2C135%20460%2C95%22%20fill%3D%22none%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%222%22%2F%3E%3Cline%20x1%3D%22370%22%20y1%3D%22135%22%20x2%3D%22370%22%20y2%3D%22280%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%22200%22%20y%3D%22168%22%20width%3D%22120%22%20height%3D%2272%22%20rx%3D%224%22%20fill%3D%22%230A192F%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22415%22%20cy%3D%22185%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22415%22%20cy%3D%22225%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%221.6%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2254%22%20font-family%3D%22monospace%22%20font-size%3D%2212%22%20fill%3D%22%2300C6FF%22%3ESM-02%20%2F%2F%20SHEET%20METAL%20ENCLOSURE%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22378%22%20font-family%3D%22monospace%22%20font-size%3D%2211%22%20fill%3D%22%2394B3D8%22%3EK-FACTOR%200.44%20%C2%B7%20DXF%20FLAT%20PATTERN%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "images": [
+        "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20420%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22g%22%20width%3D%2232%22%20height%3D%2232%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M%2032%200%20L%200%200%200%2032%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.12%22%20stroke-width%3D%220.8%22%2F%3E%3C%2Fpattern%3E%3ClinearGradient%20id%3D%22bgGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230A192F%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230F294A%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23bgGrad)%22%2F%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22592%22%20height%3D%22372%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.25%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M160%20280%20L160%20135%20L250%2095%20L460%2095%20L460%20240%20L370%20280%20Z%22%20fill%3D%22%230F294A%22%20fill-opacity%3D%220.85%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Cpolyline%20points%3D%22160%2C135%20370%2C135%20460%2C95%22%20fill%3D%22none%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%222%22%2F%3E%3Cline%20x1%3D%22370%22%20y1%3D%22135%22%20x2%3D%22370%22%20y2%3D%22280%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%22200%22%20y%3D%22168%22%20width%3D%22120%22%20height%3D%2272%22%20rx%3D%224%22%20fill%3D%22%230A192F%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22415%22%20cy%3D%22185%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22415%22%20cy%3D%22225%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%221.6%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2254%22%20font-family%3D%22monospace%22%20font-size%3D%2212%22%20fill%3D%22%2300C6FF%22%3ESM-02%20%2F%2F%20SHEET%20METAL%20ENCLOSURE%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22378%22%20font-family%3D%22monospace%22%20font-size%3D%2211%22%20fill%3D%22%2394B3D8%22%3EK-FACTOR%200.44%20%C2%B7%20DXF%20FLAT%20PATTERN%3C%2Ftext%3E%3C%2Fsvg%3E",
+        "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20420%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22g%22%20width%3D%2232%22%20height%3D%2232%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M%2032%200%20L%200%200%200%2032%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.12%22%20stroke-width%3D%220.8%22%2F%3E%3C%2Fpattern%3E%3ClinearGradient%20id%3D%22bgGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230A192F%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230F294A%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23bgGrad)%22%2F%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22592%22%20height%3D%22372%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.25%22%20stroke-width%3D%221%22%2F%3E%3Cpolygon%20points%3D%22320%2C90%20450%2C158%20450%2C275%20320%2C342%20190%2C275%20190%2C158%22%20fill%3D%22%230F294A%22%20fill-opacity%3D%220.85%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Cpolyline%20points%3D%22190%2C158%20320%2C225%20450%2C158%22%20fill%3D%22none%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%222%22%2F%3E%3Cline%20x1%3D%22320%22%20y1%3D%22225%22%20x2%3D%22320%22%20y2%3D%22342%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%222%22%2F%3E%3Cellipse%20cx%3D%22320%22%20cy%3D%22158%22%20rx%3D%2254%22%20ry%3D%2226%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Ccircle%20cx%3D%22320%22%20cy%3D%22245%22%20r%3D%2224%22%20fill%3D%22%230A192F%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2254%22%20font-family%3D%22monospace%22%20font-size%3D%2212%22%20fill%3D%22%2300C6FF%22%3ECAD-01%20%2F%2F%20SOLIDWORKS%203D%20PART%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22378%22%20font-family%3D%22monospace%22%20font-size%3D%2211%22%20fill%3D%22%2394B3D8%22%3ETOL%3A%20%C2%B10.02%20MM%20%C2%B7%20STEP%20%2F%20SLDPRT%3C%2Ftext%3E%3C%2Fsvg%3E"
+      ],
+      "featured": true,
+      "year": "2026"
+    },
+    {
+      "id": "proj-02",
+      "category": "assemblies",
+      "categoryLabel": "Mechanical Assemblies",
+      "title": "Planetary Gearbox & Drive Sub-Assembly",
+      "client": "Vector Robotics Lab",
+      "desc": "Compact high-torque planetary reduction unit with helical gear mesh verification, bearing seats, and exploded BOM.",
+      "full": "Developed a multi-stage planetary gear reducer assembly with precise center-distance tolerances, snap-ring grooves, and sealed housing interfaces. Conducted SolidWorks interference detection and motion studies across full rotation cycles before releasing shop drawings.",
+      "software": "SolidWorks Assemblies",
+      "type": "Motion & Power Transmission",
+      "output": "SLDASM + Exploded BOM + GD&T Drawings",
+      "tags": [
+        "Gearbox",
+        "Assembly",
+        "Motion Study",
+        "BOM"
+      ],
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20420%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22g%22%20width%3D%2232%22%20height%3D%2232%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M%2032%200%20L%200%200%200%2032%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.12%22%20stroke-width%3D%220.8%22%2F%3E%3C%2Fpattern%3E%3ClinearGradient%20id%3D%22bgGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230A192F%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230F294A%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23bgGrad)%22%2F%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22592%22%20height%3D%22372%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.25%22%20stroke-width%3D%221%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%22215%22%20r%3D%2278%22%20fill%3D%22%230F294A%22%20fill-opacity%3D%220.85%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%22215%22%20r%3D%2246%22%20fill%3D%22none%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%221.6%22%20stroke-dasharray%3D%226%204%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%22215%22%20r%3D%2220%22%20fill%3D%22%230A192F%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22385%22%20cy%3D%22165%22%20r%3D%2252%22%20fill%3D%22%230F294A%22%20fill-opacity%3D%220.9%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22385%22%20cy%3D%22165%22%20r%3D%2218%22%20fill%3D%22%230A192F%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%222%22%2F%3E%3Cline%20x1%3D%22265%22%20y1%3D%22215%22%20x2%3D%22385%22%20y2%3D%22165%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%221.4%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2254%22%20font-family%3D%22monospace%22%20font-size%3D%2212%22%20fill%3D%22%2300C6FF%22%3EASM-03%20%2F%2F%20MULTI-PART%20ASSEMBLY%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22378%22%20font-family%3D%22monospace%22%20font-size%3D%2211%22%20fill%3D%22%2394B3D8%22%3EINTERFERENCE%20CHECKED%20%C2%B7%20SLDASM%20%2B%20BOM%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "images": [
+        "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20420%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22g%22%20width%3D%2232%22%20height%3D%2232%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M%2032%200%20L%200%200%200%2032%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.12%22%20stroke-width%3D%220.8%22%2F%3E%3C%2Fpattern%3E%3ClinearGradient%20id%3D%22bgGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230A192F%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230F294A%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23bgGrad)%22%2F%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22592%22%20height%3D%22372%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.25%22%20stroke-width%3D%221%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%22215%22%20r%3D%2278%22%20fill%3D%22%230F294A%22%20fill-opacity%3D%220.85%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%22215%22%20r%3D%2246%22%20fill%3D%22none%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%221.6%22%20stroke-dasharray%3D%226%204%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%22215%22%20r%3D%2220%22%20fill%3D%22%230A192F%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22385%22%20cy%3D%22165%22%20r%3D%2252%22%20fill%3D%22%230F294A%22%20fill-opacity%3D%220.9%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22385%22%20cy%3D%22165%22%20r%3D%2218%22%20fill%3D%22%230A192F%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%222%22%2F%3E%3Cline%20x1%3D%22265%22%20y1%3D%22215%22%20x2%3D%22385%22%20y2%3D%22165%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%221.4%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2254%22%20font-family%3D%22monospace%22%20font-size%3D%2212%22%20fill%3D%22%2300C6FF%22%3EASM-03%20%2F%2F%20MULTI-PART%20ASSEMBLY%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22378%22%20font-family%3D%22monospace%22%20font-size%3D%2211%22%20fill%3D%22%2394B3D8%22%3EINTERFERENCE%20CHECKED%20%C2%B7%20SLDASM%20%2B%20BOM%3C%2Ftext%3E%3C%2Fsvg%3E",
+        "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20420%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22g%22%20width%3D%2232%22%20height%3D%2232%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M%2032%200%20L%200%200%200%2032%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.12%22%20stroke-width%3D%220.8%22%2F%3E%3C%2Fpattern%3E%3ClinearGradient%20id%3D%22bgGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230A192F%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230F294A%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23bgGrad)%22%2F%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22592%22%20height%3D%22372%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.25%22%20stroke-width%3D%221%22%2F%3E%3Cpolygon%20points%3D%22320%2C90%20450%2C158%20450%2C275%20320%2C342%20190%2C275%20190%2C158%22%20fill%3D%22%230F294A%22%20fill-opacity%3D%220.85%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Cpolyline%20points%3D%22190%2C158%20320%2C225%20450%2C158%22%20fill%3D%22none%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%222%22%2F%3E%3Cline%20x1%3D%22320%22%20y1%3D%22225%22%20x2%3D%22320%22%20y2%3D%22342%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%222%22%2F%3E%3Cellipse%20cx%3D%22320%22%20cy%3D%22158%22%20rx%3D%2254%22%20ry%3D%2226%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Ccircle%20cx%3D%22320%22%20cy%3D%22245%22%20r%3D%2224%22%20fill%3D%22%230A192F%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2254%22%20font-family%3D%22monospace%22%20font-size%3D%2212%22%20fill%3D%22%2300C6FF%22%3ECAD-01%20%2F%2F%20SOLIDWORKS%203D%20PART%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22378%22%20font-family%3D%22monospace%22%20font-size%3D%2211%22%20fill%3D%22%2394B3D8%22%3ETOL%3A%20%C2%B10.02%20MM%20%C2%B7%20STEP%20%2F%20SLDPRT%3C%2Ftext%3E%3C%2Fsvg%3E"
+      ],
+      "featured": true,
+      "year": "2026"
+    },
+    {
+      "id": "proj-03",
+      "category": "cad",
+      "categoryLabel": "3D CAD Modeling",
+      "title": "CNC 5-Axis Hydraulic Manifold Block",
+      "client": "FluidTech Manufacturing",
+      "desc": "Precision aluminum manifold featuring cross-drilled fluid ports, O-ring counterbores, and full ASME Y14.5 callouts.",
+      "full": "Modeled a compact 6061-T6 aluminum hydraulic manifold block optimizing internal cross-port wall thickness and minimum tool-reach depths for 5-axis CNC machining. Included complete port-plug schedule and section views for inspection.",
+      "software": "SolidWorks & AutoCAD",
+      "type": "CNC Machined Component",
+      "output": "STEP + SLDPRT + Inspection Drawing",
+      "tags": [
+        "CNC",
+        "3D CAD",
+        "Hydraulics",
+        "GD&T"
+      ],
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20420%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22g%22%20width%3D%2232%22%20height%3D%2232%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M%2032%200%20L%200%200%200%2032%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.12%22%20stroke-width%3D%220.8%22%2F%3E%3C%2Fpattern%3E%3ClinearGradient%20id%3D%22bgGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230A192F%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230F294A%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23bgGrad)%22%2F%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22592%22%20height%3D%22372%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.25%22%20stroke-width%3D%221%22%2F%3E%3Cpolygon%20points%3D%22320%2C90%20450%2C158%20450%2C275%20320%2C342%20190%2C275%20190%2C158%22%20fill%3D%22%230F294A%22%20fill-opacity%3D%220.85%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Cpolyline%20points%3D%22190%2C158%20320%2C225%20450%2C158%22%20fill%3D%22none%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%222%22%2F%3E%3Cline%20x1%3D%22320%22%20y1%3D%22225%22%20x2%3D%22320%22%20y2%3D%22342%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%222%22%2F%3E%3Cellipse%20cx%3D%22320%22%20cy%3D%22158%22%20rx%3D%2254%22%20ry%3D%2226%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Ccircle%20cx%3D%22320%22%20cy%3D%22245%22%20r%3D%2224%22%20fill%3D%22%230A192F%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2254%22%20font-family%3D%22monospace%22%20font-size%3D%2212%22%20fill%3D%22%2300C6FF%22%3ECAD-01%20%2F%2F%20SOLIDWORKS%203D%20PART%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22378%22%20font-family%3D%22monospace%22%20font-size%3D%2211%22%20fill%3D%22%2394B3D8%22%3ETOL%3A%20%C2%B10.02%20MM%20%C2%B7%20STEP%20%2F%20SLDPRT%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "images": [
+        "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20420%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22g%22%20width%3D%2232%22%20height%3D%2232%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M%2032%200%20L%200%200%200%2032%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.12%22%20stroke-width%3D%220.8%22%2F%3E%3C%2Fpattern%3E%3ClinearGradient%20id%3D%22bgGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230A192F%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230F294A%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23bgGrad)%22%2F%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22592%22%20height%3D%22372%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.25%22%20stroke-width%3D%221%22%2F%3E%3Cpolygon%20points%3D%22320%2C90%20450%2C158%20450%2C275%20320%2C342%20190%2C275%20190%2C158%22%20fill%3D%22%230F294A%22%20fill-opacity%3D%220.85%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Cpolyline%20points%3D%22190%2C158%20320%2C225%20450%2C158%22%20fill%3D%22none%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%222%22%2F%3E%3Cline%20x1%3D%22320%22%20y1%3D%22225%22%20x2%3D%22320%22%20y2%3D%22342%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%222%22%2F%3E%3Cellipse%20cx%3D%22320%22%20cy%3D%22158%22%20rx%3D%2254%22%20ry%3D%2226%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Ccircle%20cx%3D%22320%22%20cy%3D%22245%22%20r%3D%2224%22%20fill%3D%22%230A192F%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2254%22%20font-family%3D%22monospace%22%20font-size%3D%2212%22%20fill%3D%22%2300C6FF%22%3ECAD-01%20%2F%2F%20SOLIDWORKS%203D%20PART%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22378%22%20font-family%3D%22monospace%22%20font-size%3D%2211%22%20fill%3D%22%2394B3D8%22%3ETOL%3A%20%C2%B10.02%20MM%20%C2%B7%20STEP%20%2F%20SLDPRT%3C%2Ftext%3E%3C%2Fsvg%3E",
+        "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20420%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22g%22%20width%3D%2232%22%20height%3D%2232%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M%2032%200%20L%200%200%200%2032%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.12%22%20stroke-width%3D%220.8%22%2F%3E%3C%2Fpattern%3E%3ClinearGradient%20id%3D%22bgGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230A192F%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230F294A%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23bgGrad)%22%2F%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22592%22%20height%3D%22372%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.25%22%20stroke-width%3D%221%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%22215%22%20r%3D%2278%22%20fill%3D%22%230F294A%22%20fill-opacity%3D%220.85%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%22215%22%20r%3D%2246%22%20fill%3D%22none%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%221.6%22%20stroke-dasharray%3D%226%204%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%22215%22%20r%3D%2220%22%20fill%3D%22%230A192F%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22385%22%20cy%3D%22165%22%20r%3D%2252%22%20fill%3D%22%230F294A%22%20fill-opacity%3D%220.9%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22385%22%20cy%3D%22165%22%20r%3D%2218%22%20fill%3D%22%230A192F%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%222%22%2F%3E%3Cline%20x1%3D%22265%22%20y1%3D%22215%22%20x2%3D%22385%22%20y2%3D%22165%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%221.4%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2254%22%20font-family%3D%22monospace%22%20font-size%3D%2212%22%20fill%3D%22%2300C6FF%22%3EASM-03%20%2F%2F%20MULTI-PART%20ASSEMBLY%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22378%22%20font-family%3D%22monospace%22%20font-size%3D%2211%22%20fill%3D%22%2394B3D8%22%3EINTERFERENCE%20CHECKED%20%C2%B7%20SLDASM%20%2B%20BOM%3C%2Ftext%3E%3C%2Fsvg%3E"
+      ],
+      "featured": true,
+      "year": "2025"
+    },
+    {
+      "id": "proj-04",
+      "category": "product-dev",
+      "categoryLabel": "Product Development",
+      "title": "Portable IoT Sensor Housing (IP65)",
+      "client": "GridSense Hardware Startup",
+      "desc": "Injection-molded ABS enclosure with snap-fit bosses, silicone seal channel, and PCB standoffs ready for rapid prototyping.",
+      "full": "Partnered with an early-stage hardware startup to take their breadboard electronics into a sleek, manufacturable IP65 enclosure. Applied uniform 2.2 mm wall thickness, 2-degree draft angles, brass heat-set insert bosses, and produced SLA prototype files followed by tooling-ready STEP models.",
+      "software": "SolidWorks Surfacing & DFM",
+      "type": "Consumer / Industrial Product",
+      "output": "Tooling STEP + SLA STL + Renderings",
+      "tags": [
+        "Startup",
+        "Injection Molding",
+        "IoT",
+        "DFM"
+      ],
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20420%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22g%22%20width%3D%2232%22%20height%3D%2232%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M%2032%200%20L%200%200%200%2032%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.12%22%20stroke-width%3D%220.8%22%2F%3E%3C%2Fpattern%3E%3ClinearGradient%20id%3D%22bgGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230A192F%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230F294A%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23bgGrad)%22%2F%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22592%22%20height%3D%22372%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.25%22%20stroke-width%3D%221%22%2F%3E%3Crect%20x%3D%22180%22%20y%3D%22120%22%20width%3D%22280%22%20height%3D%22175%22%20rx%3D%2222%22%20fill%3D%22%230F294A%22%20fill-opacity%3D%220.88%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%22208%22%20y%3D%22146%22%20width%3D%22150%22%20height%3D%22122%22%20rx%3D%2210%22%20fill%3D%22%230A192F%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%221.8%22%2F%3E%3Ccircle%20cx%3D%22408%22%20cy%3D%22182%22%20r%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22408%22%20cy%3D%22240%22%20r%3D%2214%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%221.8%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2254%22%20font-family%3D%22monospace%22%20font-size%3D%2212%22%20fill%3D%22%2300C6FF%22%3EPRD-04%20%2F%2F%20PRODUCT%20DEVELOPMENT%20%26amp%3B%20DFM%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22378%22%20font-family%3D%22monospace%22%20font-size%3D%2211%22%20fill%3D%22%2394B3D8%22%3ECNC%20%2F%20INJECTION%20MOLD%20READY%20%C2%B7%20PROTOTYPE%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "images": [
+        "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20420%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22g%22%20width%3D%2232%22%20height%3D%2232%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M%2032%200%20L%200%200%200%2032%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.12%22%20stroke-width%3D%220.8%22%2F%3E%3C%2Fpattern%3E%3ClinearGradient%20id%3D%22bgGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230A192F%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230F294A%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23bgGrad)%22%2F%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22592%22%20height%3D%22372%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.25%22%20stroke-width%3D%221%22%2F%3E%3Crect%20x%3D%22180%22%20y%3D%22120%22%20width%3D%22280%22%20height%3D%22175%22%20rx%3D%2222%22%20fill%3D%22%230F294A%22%20fill-opacity%3D%220.88%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%22208%22%20y%3D%22146%22%20width%3D%22150%22%20height%3D%22122%22%20rx%3D%2210%22%20fill%3D%22%230A192F%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%221.8%22%2F%3E%3Ccircle%20cx%3D%22408%22%20cy%3D%22182%22%20r%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22408%22%20cy%3D%22240%22%20r%3D%2214%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%221.8%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2254%22%20font-family%3D%22monospace%22%20font-size%3D%2212%22%20fill%3D%22%2300C6FF%22%3EPRD-04%20%2F%2F%20PRODUCT%20DEVELOPMENT%20%26amp%3B%20DFM%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22378%22%20font-family%3D%22monospace%22%20font-size%3D%2211%22%20fill%3D%22%2394B3D8%22%3ECNC%20%2F%20INJECTION%20MOLD%20READY%20%C2%B7%20PROTOTYPE%3C%2Ftext%3E%3C%2Fsvg%3E",
+        "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20420%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22g%22%20width%3D%2232%22%20height%3D%2232%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M%2032%200%20L%200%200%200%2032%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.12%22%20stroke-width%3D%220.8%22%2F%3E%3C%2Fpattern%3E%3ClinearGradient%20id%3D%22bgGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230A192F%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230F294A%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23bgGrad)%22%2F%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22592%22%20height%3D%22372%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.25%22%20stroke-width%3D%221%22%2F%3E%3Cpolygon%20points%3D%22320%2C90%20450%2C158%20450%2C275%20320%2C342%20190%2C275%20190%2C158%22%20fill%3D%22%230F294A%22%20fill-opacity%3D%220.85%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Cpolyline%20points%3D%22190%2C158%20320%2C225%20450%2C158%22%20fill%3D%22none%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%222%22%2F%3E%3Cline%20x1%3D%22320%22%20y1%3D%22225%22%20x2%3D%22320%22%20y2%3D%22342%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%222%22%2F%3E%3Cellipse%20cx%3D%22320%22%20cy%3D%22158%22%20rx%3D%2254%22%20ry%3D%2226%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%221.8%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Ccircle%20cx%3D%22320%22%20cy%3D%22245%22%20r%3D%2224%22%20fill%3D%22%230A192F%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2254%22%20font-family%3D%22monospace%22%20font-size%3D%2212%22%20fill%3D%22%2300C6FF%22%3ECAD-01%20%2F%2F%20SOLIDWORKS%203D%20PART%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22378%22%20font-family%3D%22monospace%22%20font-size%3D%2211%22%20fill%3D%22%2394B3D8%22%3ETOL%3A%20%C2%B10.02%20MM%20%C2%B7%20STEP%20%2F%20SLDPRT%3C%2Ftext%3E%3C%2Fsvg%3E"
+      ],
+      "featured": true,
+      "year": "2026"
+    },
+    {
+      "id": "proj-05",
+      "category": "sheet-metal",
+      "categoryLabel": "Sheet Metal Design",
+      "title": "Modular Server Rack Mounting Chassis",
+      "client": "CoreData Infrastructure",
+      "desc": "2U perforated rack-mount chassis with captive PEM nut locations and tool-less side rail detents.",
+      "full": "Designed a 2U 19-inch rackmount chassis engineered for high-volume punching and progressive press-brake bending. Standardized PEM fastener callouts and airflow perforation ratios for thermal efficiency.",
+      "software": "SolidWorks Sheet Metal",
+      "type": "Chassis & Bracketry",
+      "output": "DXF + Bend Sheet + Assembly",
+      "tags": [
+        "2U Chassis",
+        "PEM",
+        "Sheet Metal"
+      ],
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20420%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22g%22%20width%3D%2232%22%20height%3D%2232%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M%2032%200%20L%200%200%200%2032%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.12%22%20stroke-width%3D%220.8%22%2F%3E%3C%2Fpattern%3E%3ClinearGradient%20id%3D%22bgGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230A192F%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230F294A%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23bgGrad)%22%2F%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22592%22%20height%3D%22372%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.25%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M160%20280%20L160%20135%20L250%2095%20L460%2095%20L460%20240%20L370%20280%20Z%22%20fill%3D%22%230F294A%22%20fill-opacity%3D%220.85%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Cpolyline%20points%3D%22160%2C135%20370%2C135%20460%2C95%22%20fill%3D%22none%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%222%22%2F%3E%3Cline%20x1%3D%22370%22%20y1%3D%22135%22%20x2%3D%22370%22%20y2%3D%22280%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%22200%22%20y%3D%22168%22%20width%3D%22120%22%20height%3D%2272%22%20rx%3D%224%22%20fill%3D%22%230A192F%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22415%22%20cy%3D%22185%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22415%22%20cy%3D%22225%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%221.6%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2254%22%20font-family%3D%22monospace%22%20font-size%3D%2212%22%20fill%3D%22%2300C6FF%22%3ESM-02%20%2F%2F%20SHEET%20METAL%20ENCLOSURE%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22378%22%20font-family%3D%22monospace%22%20font-size%3D%2211%22%20fill%3D%22%2394B3D8%22%3EK-FACTOR%200.44%20%C2%B7%20DXF%20FLAT%20PATTERN%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "images": [
+        "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20420%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22g%22%20width%3D%2232%22%20height%3D%2232%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M%2032%200%20L%200%200%200%2032%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.12%22%20stroke-width%3D%220.8%22%2F%3E%3C%2Fpattern%3E%3ClinearGradient%20id%3D%22bgGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230A192F%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230F294A%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23bgGrad)%22%2F%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22592%22%20height%3D%22372%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.25%22%20stroke-width%3D%221%22%2F%3E%3Cpath%20d%3D%22M160%20280%20L160%20135%20L250%2095%20L460%2095%20L460%20240%20L370%20280%20Z%22%20fill%3D%22%230F294A%22%20fill-opacity%3D%220.85%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Cpolyline%20points%3D%22160%2C135%20370%2C135%20460%2C95%22%20fill%3D%22none%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%222%22%2F%3E%3Cline%20x1%3D%22370%22%20y1%3D%22135%22%20x2%3D%22370%22%20y2%3D%22280%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%22200%22%20y%3D%22168%22%20width%3D%22120%22%20height%3D%2272%22%20rx%3D%224%22%20fill%3D%22%230A192F%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22415%22%20cy%3D%22185%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22415%22%20cy%3D%22225%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%221.6%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2254%22%20font-family%3D%22monospace%22%20font-size%3D%2212%22%20fill%3D%22%2300C6FF%22%3ESM-02%20%2F%2F%20SHEET%20METAL%20ENCLOSURE%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22378%22%20font-family%3D%22monospace%22%20font-size%3D%2211%22%20fill%3D%22%2394B3D8%22%3EK-FACTOR%200.44%20%C2%B7%20DXF%20FLAT%20PATTERN%3C%2Ftext%3E%3C%2Fsvg%3E"
+      ],
+      "featured": true,
+      "year": "2025"
+    },
+    {
+      "id": "proj-06",
+      "category": "assemblies",
+      "categoryLabel": "Mechanical Assemblies",
+      "title": "Automated Conveyor Diverter Mechanism",
+      "client": "PackLine Logistics",
+      "desc": "Pneumatically actuated sorting arm assembly integrating extruded aluminum framing, linear bearings, and sensor brackets.",
+      "full": "Built a complete conveyor diverter station integrating off-the-shelf 80/20 aluminum profiles, pneumatic cylinders, custom CNC pivot blocks, and optical sensor mounts. Verified stroke travel and zero-interference clearances.",
+      "software": "SolidWorks & AutoCAD",
+      "type": "Industrial Automation",
+      "output": "Full Assembly + Weldment Cut List",
+      "tags": [
+        "Automation",
+        "Weldments",
+        "Assembly"
+      ],
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20420%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22g%22%20width%3D%2232%22%20height%3D%2232%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M%2032%200%20L%200%200%200%2032%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.12%22%20stroke-width%3D%220.8%22%2F%3E%3C%2Fpattern%3E%3ClinearGradient%20id%3D%22bgGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230A192F%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230F294A%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23bgGrad)%22%2F%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22592%22%20height%3D%22372%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.25%22%20stroke-width%3D%221%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%22215%22%20r%3D%2278%22%20fill%3D%22%230F294A%22%20fill-opacity%3D%220.85%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%22215%22%20r%3D%2246%22%20fill%3D%22none%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%221.6%22%20stroke-dasharray%3D%226%204%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%22215%22%20r%3D%2220%22%20fill%3D%22%230A192F%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22385%22%20cy%3D%22165%22%20r%3D%2252%22%20fill%3D%22%230F294A%22%20fill-opacity%3D%220.9%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22385%22%20cy%3D%22165%22%20r%3D%2218%22%20fill%3D%22%230A192F%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%222%22%2F%3E%3Cline%20x1%3D%22265%22%20y1%3D%22215%22%20x2%3D%22385%22%20y2%3D%22165%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%221.4%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2254%22%20font-family%3D%22monospace%22%20font-size%3D%2212%22%20fill%3D%22%2300C6FF%22%3EASM-03%20%2F%2F%20MULTI-PART%20ASSEMBLY%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22378%22%20font-family%3D%22monospace%22%20font-size%3D%2211%22%20fill%3D%22%2394B3D8%22%3EINTERFERENCE%20CHECKED%20%C2%B7%20SLDASM%20%2B%20BOM%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "images": [
+        "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20420%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22g%22%20width%3D%2232%22%20height%3D%2232%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M%2032%200%20L%200%200%200%2032%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.12%22%20stroke-width%3D%220.8%22%2F%3E%3C%2Fpattern%3E%3ClinearGradient%20id%3D%22bgGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230A192F%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230F294A%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23bgGrad)%22%2F%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22592%22%20height%3D%22372%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.25%22%20stroke-width%3D%221%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%22215%22%20r%3D%2278%22%20fill%3D%22%230F294A%22%20fill-opacity%3D%220.85%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%22215%22%20r%3D%2246%22%20fill%3D%22none%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%221.6%22%20stroke-dasharray%3D%226%204%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%22215%22%20r%3D%2220%22%20fill%3D%22%230A192F%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22385%22%20cy%3D%22165%22%20r%3D%2252%22%20fill%3D%22%230F294A%22%20fill-opacity%3D%220.9%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22385%22%20cy%3D%22165%22%20r%3D%2218%22%20fill%3D%22%230A192F%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%222%22%2F%3E%3Cline%20x1%3D%22265%22%20y1%3D%22215%22%20x2%3D%22385%22%20y2%3D%22165%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%221.4%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2254%22%20font-family%3D%22monospace%22%20font-size%3D%2212%22%20fill%3D%22%2300C6FF%22%3EASM-03%20%2F%2F%20MULTI-PART%20ASSEMBLY%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22378%22%20font-family%3D%22monospace%22%20font-size%3D%2211%22%20fill%3D%22%2394B3D8%22%3EINTERFERENCE%20CHECKED%20%C2%B7%20SLDASM%20%2B%20BOM%3C%2Ftext%3E%3C%2Fsvg%3E",
+        "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20420%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22g%22%20width%3D%2232%22%20height%3D%2232%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M%2032%200%20L%200%200%200%2032%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.12%22%20stroke-width%3D%220.8%22%2F%3E%3C%2Fpattern%3E%3ClinearGradient%20id%3D%22bgGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230A192F%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230F294A%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23bgGrad)%22%2F%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22592%22%20height%3D%22372%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-opacity%3D%220.25%22%20stroke-width%3D%221%22%2F%3E%3Crect%20x%3D%22180%22%20y%3D%22120%22%20width%3D%22280%22%20height%3D%22175%22%20rx%3D%2222%22%20fill%3D%22%230F294A%22%20fill-opacity%3D%220.88%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%22208%22%20y%3D%22146%22%20width%3D%22150%22%20height%3D%22122%22%20rx%3D%2210%22%20fill%3D%22%230A192F%22%20stroke%3D%22%23007BFF%22%20stroke-width%3D%221.8%22%2F%3E%3Ccircle%20cx%3D%22408%22%20cy%3D%22182%22%20r%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22408%22%20cy%3D%22240%22%20r%3D%2214%22%20fill%3D%22none%22%20stroke%3D%22%2300C6FF%22%20stroke-width%3D%221.8%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2254%22%20font-family%3D%22monospace%22%20font-size%3D%2212%22%20fill%3D%22%2300C6FF%22%3EPRD-04%20%2F%2F%20PRODUCT%20DEVELOPMENT%20%26amp%3B%20DFM%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22378%22%20font-family%3D%22monospace%22%20font-size%3D%2211%22%20fill%3D%22%2394B3D8%22%3ECNC%20%2F%20INJECTION%20MOLD%20READY%20%C2%B7%20PROTOTYPE%3C%2Ftext%3E%3C%2Fsvg%3E"
+      ],
+      "featured": true,
+      "year": "2025"
+    }
+  ],
+  "awards": [
+    {
+      "id": "awd-01",
+      "title": "Certified SolidWorks Professional (CSWP)",
+      "issuer": "Dassault Systèmes",
+      "year": "2024",
+      "desc": "Verified proficiency in parametric part modeling, complex assemblies, configurations, and design tables."
+    },
+    {
+      "id": "awd-02",
+      "title": "150+ Mechanical Designs Published",
+      "issuer": "@mechaform_design Portfolio",
+      "year": "2026",
+      "desc": "Consistent engineering showcase across SolidWorks, AutoCAD, sheet metal, and industrial product concepts."
+    },
+    {
+      "id": "awd-03",
+      "title": "Startup & Manufacturing DFM Partner",
+      "issuer": "Global Hardware Clients",
+      "year": "2025",
+      "desc": "Trusted by hardware startups and fabrication shops across North America, Europe, and South Asia."
+    }
+  ],
+  "contact": {
+    "email": "contact@mechaformdesigns.com",
+    "whatsapp": "+1 214-896-5298",
+    "instagram": "https://www.instagram.com/mechaform_design/",
+    "facebook": "https://www.facebook.com/profile.php?id=100068357740107",
+    "linkedin": "https://www.linkedin.com",
+    "location": "Dallas, TX · Remote Worldwide"
+  },
+  "theme": "royal-blueprint"
+}
